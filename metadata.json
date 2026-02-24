@@ -1,0 +1,5 @@
+{
+  "name": "Shirdi Sai Seva Asthaan",
+  "description": "A serene and mystical website for the Shirdi Sai Seva Asthaan temple in West Orange, NJ, inspiring peace and tranquility.",
+  "requestFramePermissions": ["geolocation"]
+}
